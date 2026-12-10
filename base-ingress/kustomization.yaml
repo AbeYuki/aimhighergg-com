@@ -1,6 +1,0 @@
-# hard link ../base/
-apiVersion: kustomize.config.k8s.io/v1beta1
-kind: Kustomization
-resources:
-  - cluster-issuer.yaml
-  - ingress-tls.yaml
